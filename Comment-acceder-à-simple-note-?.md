@@ -1,5 +1,5 @@
 ## Comment accéder à simple note ? 
-Afin d'accéder à **Simple Note,**il est requis d'avoir : 
+Afin d'accéder à **Simple Note**,il est requis d'avoir : 
 ➪ Une connexion internet
 ➪ Un navigateur
 ➪ Un compte simple note
